@@ -59,7 +59,7 @@ def update_payment(order_id):
     order["paid"] = data["paid"]
     return jsonify(order), 200
 
-# DELETE - Remove an Order
+# Rowel Dulu
 @app.delete("/orders/<int:order_id>")
 def delete_order(order_id):
     order = find_order(order_id)
